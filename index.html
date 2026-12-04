@@ -1,13 +1,131 @@
 <!DOCTYPE html>
-<html lang="ja"><link rel="stylesheet" href="./style.css" />
+<html lang="ja">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>sakisakisakisakiiii</title>
+  <title>Sakie Fujita | Illustration & Object</title>
   <link rel="stylesheet" href="./style.css" />
 </head>
 <body>
-  <h1>Hello, GitHub Pages</h1>
-  <p>テスト公開中です。</p>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand">
+        <a href="#top" class="artist-name">Sakie Fujita</a>
+        <p class="artist-role">Illustrator / Object Maker</p>
+      </div>
+      <nav class="site-nav" aria-label="メインナビゲーション">
+        <a href="#works">Works</a>
+        <a href="#profile">Profile</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ギャラリーセクション -->
+    <section id="works" class="section works-section">
+      <div class="section-header">
+        <h1 class="section-title">Works</h1>
+        <div class="filter-bar" role="tablist" aria-label="作品カテゴリ絞り込み">
+          <button type="button" class="filter-btn is-active" data-filter="all">All</button>
+          <button type="button" class="filter-btn" data-filter="Illustration">Illustration</button>
+          <button type="button" class="filter-btn" data-filter="Object">Object</button>
+        </div>
+      </div>
+
+      <div id="gallery-grid" class="gallery-grid" aria-live="polite"></div>
+    </section>
+
+    <!-- プロフィールセクション -->
+    <section id="profile" class="section profile-section">
+      <div class="section-header">
+        <h2 class="section-title">Profile</h2>
+      </div>
+      <div class="profile-grid">
+        <div class="profile-bio">
+          <p class="profile-lead">
+            身近な生きものや自然素材の佇まいを手がかりに、平面のイラストレーションと立体造形を制作しています。
+          </p>
+          <p>
+            書籍装画・挿絵の制作をはじめ、竹や木、植物繊維などの自然素材を用いたオブジェ・クラフト作品の制作、展示を行っています。
+          </p>
+        </div>
+        <dl class="profile-history">
+          <div class="history-row">
+            <dt>活動拠点</dt>
+            <dd>東京</dd>
+          </div>
+          <div class="history-row">
+            <dt>制作領域</dt>
+            <dd>イラストレーション / 立体作品・自然素材オブジェ / 展示企画</dd>
+          </div>
+          <div class="history-row">
+            <dt>主な展示・仕事</dt>
+            <dd>書籍イラストレーション、企画展・グループ展への出展、ワークショップ講師 ほか</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- お問い合わせセクション -->
+    <section id="contact" class="section contact-section">
+      <div class="section-header">
+        <h2 class="section-title">Contact</h2>
+      </div>
+      <div class="contact-box">
+        <p>
+          イラストレーションの制作、立体作品の展示・制作のご依頼やご相談は、下記メールアドレスよりお気軽にお問い合わせください。
+        </p>
+        <p class="contact-mail">
+          <a href="mailto:hello@example.com">hello@example.com</a>
+        </p>
+        <ul class="social-links">
+          <li><a href="https://instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+          <li><a href="https://note.com/" target="_blank" rel="noopener noreferrer">note</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <small>© Sakie Fujita</small>
+  </footer>
+
+  <!-- 詳細モーダル -->
+  <div id="work-modal" class="modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" aria-label="閉じる" data-close-modal>×</button>
+
+      <div class="modal-body">
+        <div class="modal-media">
+          <div class="modal-image-frame">
+            <img id="modal-image" src="" alt="" />
+          </div>
+          <div id="modal-thumbs" class="modal-thumbs" aria-label="作品画像切り替え"></div>
+        </div>
+
+        <div class="modal-info">
+          <p id="modal-category" class="modal-category"></p>
+          <h2 id="modal-title" class="modal-title"></h2>
+
+          <dl class="modal-meta">
+            <div class="meta-row">
+              <dt>Year</dt>
+              <dd id="modal-year"></dd>
+            </div>
+            <div class="meta-row">
+              <dt>Material / Size</dt>
+              <dd id="modal-spec"></dd>
+            </div>
+          </dl>
+
+          <p id="modal-comment" class="modal-comment"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="./script.js"></script>
 </body>
 </html>
