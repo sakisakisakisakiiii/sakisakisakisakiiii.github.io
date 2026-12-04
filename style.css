@@ -1,0 +1,28 @@
+/* 基本の文字と余白 */
+body {
+  margin: 0;
+  padding: 40px 20px;
+  font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+  font-size: 16px;
+  line-height: 1.8;
+  color: #222222;
+  background-color: #ffffff;
+}
+
+/* コンテンツ幅を中央にそろえる */
+main {
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+h1 {
+  margin-top: 0;
+  margin-bottom: 16px;
+  font-size: 28px;
+  line-height: 1.4;
+}
+
+p {
+  margin-top: 0;
+  margin-bottom: 20px;
+}
