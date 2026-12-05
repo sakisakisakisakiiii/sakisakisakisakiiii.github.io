@@ -45,7 +45,7 @@ img {
   position: sticky;
   top: 0;
   z-index: 20;
-  background-color: rgba(20, 20, 20, 0.55);
+  background-color: --bg: #0057ff;
   backdrop-filter: blur(8px);
   border-bottom: 1px solid var(--border);
 }
